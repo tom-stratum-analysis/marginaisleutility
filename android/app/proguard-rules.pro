@@ -1,0 +1,3 @@
+-keep class com.example.flipsignal.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn javax.annotation.**
